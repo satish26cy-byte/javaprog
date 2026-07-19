@@ -1,0 +1,308 @@
+1.append()
+
+package sampleweekend;
+
+public class buffer {
+
+	public static void main(String[] args) {
+		// TODO Auto-generated method stub
+
+		//Adds text at the end of the existing string.
+
+		StringBuffer sb = new StringBuffer("Hello");
+
+		sb.append(" World");
+
+		System.out.println(sb); 
+	}
+
+}
+--------------------------------------------------------------------------------------------------------------------------
+2.insert()
+package sampleweekend;
+
+public class Inse {
+
+	public static void main(String[] args) {
+		// TODO Auto-generated method stub
+
+		//Inserts text at a specified index.
+
+		StringBuffer sb = new StringBuffer("Hello World");
+
+		sb.insert(5, " Java");
+
+		System.out.println(sb); 
+	}
+
+}
+
+
+--------------------------------------------------------------------------------------------------------------------------
+
+3.replace()
+
+package sampleweekend;
+
+public class repla {
+
+	public static void main(String[] args) {
+		// TODO Auto-generated method stub
+
+	//	Replaces characters from start to end with given string.
+
+		StringBuffer sb = new StringBuffer("Hello World");
+
+		sb.replace(6, 11, "Java");
+
+		System.out.println(sb); // Output: Hello Java
+
+	}
+
+}
+
+
+--------------------------------------------------------------------------------------------------------------------------
+4.delete()
+
+package sampleweekend;
+
+public class delet {
+
+	public static void main(String[] args) {
+		// TODO Auto-generated method stub
+
+		//Deletes characters from start to end.
+
+		StringBuffer sb = new StringBuffer("Hello Java World");
+
+		sb.delete(6, 11);
+
+		System.out.println(sb); 
+
+	}
+
+}
+
+
+--------------------------------------------------------------------------------------------------------------------------
+5.deleteCharAt()
+
+package sampleweekend;
+
+public class deletech {
+
+	public static void main(String[] args) {
+		// TODO Auto-generated method stub
+		
+
+	//Deletes a character at a specific index.
+
+		StringBuffer sb = new StringBuffer("Hello");
+
+		sb.deleteCharAt(4);
+
+		System.out.println(sb); 
+
+	}
+
+}
+
+-------------------------------------------------------------------------------------------------------------------------
+6.reverse()
+
+package sampleweekend;
+
+public class rever {
+
+	public static void main(String[] args) {
+		// TODO Auto-generated method stub
+
+		//Reverses the sequence of characters.
+
+		StringBuffer sb = new StringBuffer("Hello");
+
+		sb.reverse();
+
+		System.out.println(sb); 
+
+	}
+
+}
+
+--------------------------------------------------------------------------------------------------------------------------
+7.capacity()
+
+package sampleweekend;
+
+public class capac {
+
+	public static void main(String[] args) {
+		// TODO Auto-generated method stub
+
+	//	Returns the current capacity (allocated memory, not the length).
+
+		StringBuffer sb = new StringBuffer();
+
+		System.out.println(sb.capacity()); 
+
+	}
+
+}
+
+--------------------------------------------------------------------------------------------------------------------------
+8.ensureCapacity()
+
+package sampleweekend;
+
+public class ensurcap {
+
+	public static void main(String[] args) {
+		// TODO Auto-generated method stub
+		
+
+		//Ensures that capacity is at least the given minimum.
+
+		StringBuffer sb = new StringBuffer();
+
+		sb.ensureCapacity(50);
+
+		System.out.println(sb.capacity()); 
+
+	}
+
+}
+--------------------------------------------------------------------------------------------------------------------------
+9.charAt()
+
+package sampleweekend;
+
+public class chaat {
+
+	public static void main(String[] args) {
+		// TODO Auto-generated method stub
+
+		//Returns character at given index.
+
+		StringBuffer sb = new StringBuffer("Hello");
+
+		System.out.println(sb.charAt(1)); 
+
+	}
+
+}
+
+--------------------------------------------------------------------------------------------------------------------------
+10.setCharAt()
+
+package sampleweekend;
+
+public class setch {
+
+	public static void main(String[] args) {
+		// TODO Auto-generated method stub
+
+		//Changes the character at a given index.
+
+		StringBuffer sb = new StringBuffer("Hello");
+
+		sb.setCharAt(0, 'Y');
+
+		System.out.println(sb); 
+
+	}
+
+}
+
+--------------------------------------------------------------------------------------------------------------------------
+11.substring()
+
+package sampleweekend;
+
+public class subst {
+
+	public static void main(String[] args) {
+		// TODO Auto-generated method stub
+
+		//Extracts a substring (just like String).
+
+		StringBuffer sb = new StringBuffer("Hello World");
+
+		System.out.println(sb.substring(6)); 
+
+		System.out.println(sb.substring(0, 5)); 
+
+	}
+
+}
+
+
+-------------------------------------------------------------------------------------------------------------------------
+12.length()
+
+package sampleweekend;
+
+public class lengt {
+
+	public static void main(String[] args) {
+		// TODO Auto-generated method stub
+
+		//Returns the length (number of characters).
+
+		StringBuffer sb = new StringBuffer("Hello");
+
+		System.out.println(sb.length()); 
+
+	}
+
+}
+
+
+--------------------------------------------------------------------------------------------------------------------------
+
+13.setLength()
+
+package sampleweekend;
+
+public class setle {
+
+	public static void main(String[] args) {
+		// TODO Auto-generated method stub
+
+		//Sets the length of the sequence. If shorter, it truncates; if longer, fills with \u0000.
+
+		StringBuffer sb = new StringBuffer("Hello World");
+
+		sb.setLength(5);
+
+		System.out.println(sb); 
+
+	}
+
+}
+
+
+--------------------------------------------------------------------------------------------------------------------------
+14.toString()
+
+package sampleweekend;
+
+public class tostr {
+
+	public static void main(String[] args) {
+		// TODO Auto-generated method stub
+
+		//Converts the StringBuilder/StringBuffer back to a String.
+
+		StringBuffer sb = new StringBuffer("Hello");
+
+		String str = sb.toString();
+
+		System.out.println(str); 
+
+	}
+
+}
+
+
+--------------------------------------------------------------------------------------------------------------------------
